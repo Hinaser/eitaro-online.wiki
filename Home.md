@@ -10,6 +10,8 @@
 このアドオンを使うと例えば、英語辞書サイトに自分でわざわざ移動しなくても英語辞書サイトのURLを設定するだけで、タブはそのままに英単語の意味の検索ができるようになります。  
 また検索したキーワードの履歴を保存できます。このアドオンで日々英単語を調べれば、自分のわからなかった単語の一覧が履歴としてブラウザのデータベースに蓄積されていきます。この一覧はHTML形式でいつでもファイルにエクスポートすることも可能です。英単語の復習をエクスポートしたファイルを使ってすることも可能です。  
 
+[[https://github.com/Hinaser/eitaro-online/blob/master/test/image/export.png|alt=Searching]]  
+
 ## 設定
 [[https://github.com/Hinaser/eitaro-online/blob/master/test/image/Configuration.png|alt=Searching]]  
 
